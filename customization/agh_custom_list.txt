@@ -19,9 +19,7 @@
 !! xiaomi
 ||api.miwifi.com^
 !! other
-||cmd^
 ||google^
-||nebula^
 ||anthropic.com^
 ||example.org^
 ||openai.com^

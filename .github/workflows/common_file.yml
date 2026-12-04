@@ -19,6 +19,7 @@ jobs:
       UPSTREAM_DNS:                 127.0.0.1:54
       # LAN_DOMAINS:                  https://is.gd/VC7Ieb
       DIRECT_DOMAINS_WITHOUT_LAN:   https://is.gd/na2nLa
+      AGH_CUSTOM_LIST:              https://is.gd/TU1nQG
 
 
     steps:
@@ -31,8 +32,9 @@ jobs:
 
       - name: Download Contents
         run: |
-          mkdir ./tmp
-          curl -sSL "${{ env.DIRECT_DOMAINS_WITHOUT_LAN }}" > ./tmp/list_direct.txt
+          mkdir -p ./tmp
+          curl --fail --show-error --location "${{ env.DIRECT_DOMAINS_WITHOUT_LAN }}" -o ./tmp/list_direct.txt
+          curl --fail --show-error --location "${{ env.AGH_CUSTOM_LIST }}" -o ./tmp/agh_custom_list_remote.txt
 
       - name: Generate Files
         run: |
@@ -40,6 +42,9 @@ jobs:
           (echo "" && cat ./tmp/list_direct.txt) >> ./result/agh_direct_alidns.txt
           cat ./customization/base_content.txt > ./result/agh_direct_updns.txt
           (echo "" && cat ./tmp/list_direct.txt) >>  ./result/agh_direct_updns.txt
+          cat ./customization/agh_custom_list.txt > ./result/agh_custom_list.txt
+          printf '\n' >> ./result/agh_custom_list.txt
+          cat ./tmp/agh_custom_list_remote.txt >> ./result/agh_custom_list.txt
           # Generate AGH-format files
           python3 script/gen_agh_file.py ./result/agh_direct_alidns.txt --dns ${{ env.ALI_DNS }}
           python3 script/gen_agh_file.py ./result/agh_direct_updns.txt --dns ${{ env.UPSTREAM_DNS }}

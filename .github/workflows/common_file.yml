@@ -46,8 +46,8 @@ jobs:
           printf '\n' >> ./result/agh_custom_list.txt
           cat ./tmp/agh_custom_list_remote.txt >> ./result/agh_custom_list.txt
           # Generate AGH-format files
-          python3 script/gen_agh_file.py ./result/agh_direct_alidns.txt --dns ${{ env.ALI_DNS }}
-          python3 script/gen_agh_file.py ./result/agh_direct_updns.txt --dns ${{ env.UPSTREAM_DNS }}
+          python3 script/gen_agh_file.py ./result/agh_direct_alidns.txt --dns ${{ env.ALI_DNS }} --no-backup
+          python3 script/gen_agh_file.py ./result/agh_direct_updns.txt --dns ${{ env.UPSTREAM_DNS }} --no-backup
 
       - name: Remove Temporary Files
         run: |

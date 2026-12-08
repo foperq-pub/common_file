@@ -250,6 +250,7 @@
 [/001pt.com/]127.0.0.1:54
 [/001sj.net/]127.0.0.1:54
 [/001tudou.com/]127.0.0.1:54
+[/001u.com/]127.0.0.1:54
 [/001wifi.com/]127.0.0.1:54
 [/00257.com/]127.0.0.1:54
 [/002lzj.com/]127.0.0.1:54
@@ -2185,6 +2186,7 @@
 [/256cha.com/]127.0.0.1:54
 [/25752.com/]127.0.0.1:54
 [/258ch.com/]127.0.0.1:54
+[/258en.com/]127.0.0.1:54
 [/258fuwu.com/]127.0.0.1:54
 [/258sd.com/]127.0.0.1:54
 [/25az.com/]127.0.0.1:54
@@ -2453,6 +2455,7 @@
 [/3304399.net/]127.0.0.1:54
 [/33105.com/]127.0.0.1:54
 [/331234.xyz/]127.0.0.1:54
+[/3320.net/]127.0.0.1:54
 [/3321.com/]127.0.0.1:54
 [/3322.cc/]127.0.0.1:54
 [/3322.net/]127.0.0.1:54
@@ -3095,6 +3098,7 @@
 [/419g.com/]127.0.0.1:54
 [/41game.com/]127.0.0.1:54
 [/41gw.com/]127.0.0.1:54
+[/41huiyi.com/]127.0.0.1:54
 [/41ms.com/]127.0.0.1:54
 [/41wan.com/]127.0.0.1:54
 [/41xt.com/]127.0.0.1:54
@@ -3308,6 +3312,7 @@
 [/514200.com/]127.0.0.1:54
 [/5144wan.com/]127.0.0.1:54
 [/51508.com/]127.0.0.1:54
+[/51511.com/]127.0.0.1:54
 [/5151888.xyz/]127.0.0.1:54
 [/5151app.com/]127.0.0.1:54
 [/5151sc.com/]127.0.0.1:54
@@ -3751,6 +3756,7 @@
 [/51xcr.com/]127.0.0.1:54
 [/51xcrc.com/]127.0.0.1:54
 [/51xiancheng.com/]127.0.0.1:54
+[/51xinhu.com/]127.0.0.1:54
 [/51xinyuan.com/]127.0.0.1:54
 [/51xnj.com/]127.0.0.1:54
 [/51xuanmu.com/]127.0.0.1:54
@@ -3818,6 +3824,7 @@
 [/520diandu.com/]127.0.0.1:54
 [/520hello.com/]127.0.0.1:54
 [/520hhht.com/]127.0.0.1:54
+[/520homo.com/]127.0.0.1:54
 [/520hspfb.com/]127.0.0.1:54
 [/520it.com/]127.0.0.1:54
 [/520lpy.com/]127.0.0.1:54
@@ -4255,6 +4262,7 @@
 [/58iclick.com/]127.0.0.1:54
 [/58insure.com/]127.0.0.1:54
 [/58iwan.com/]127.0.0.1:54
+[/58izl.com/]127.0.0.1:54
 [/58jb.com/]127.0.0.1:54
 [/58jmw.com/]127.0.0.1:54
 [/58kad.com/]127.0.0.1:54
@@ -4424,6 +4432,7 @@
 [/5kda.com/]127.0.0.1:54
 [/5khouse.com/]127.0.0.1:54
 [/5kwuke.com/]127.0.0.1:54
+[/5lanren.com/]127.0.0.1:54
 [/5lux.com/]127.0.0.1:54
 [/5mapk.com/]127.0.0.1:54
 [/5nd.com/]127.0.0.1:54
@@ -4480,6 +4489,7 @@
 [/5zai.com/]127.0.0.1:54
 [/5zd.com/]127.0.0.1:54
 [/5zg.com/]127.0.0.1:54
+[/5zhr.com/]127.0.0.1:54
 [/5zls.com/]127.0.0.1:54
 [/5zw.com/]127.0.0.1:54
 [/6-u.com/]127.0.0.1:54
@@ -5004,6 +5014,7 @@
 [/7grandcross.com/]127.0.0.1:54
 [/7gugu.com/]127.0.0.1:54
 [/7hcn.com/]127.0.0.1:54
+[/7hua.com/]127.0.0.1:54
 [/7icp.com/]127.0.0.1:54
 [/7ipr.com/]127.0.0.1:54
 [/7its.com/]127.0.0.1:54
@@ -5214,6 +5225,7 @@
 [/86hk.vip/]127.0.0.1:54
 [/86hr.com/]127.0.0.1:54
 [/86huoche.com/]127.0.0.1:54
+[/86jg.com/]127.0.0.1:54
 [/86joy.com/]127.0.0.1:54
 [/86kongqi.com/]127.0.0.1:54
 [/86mama.com/]127.0.0.1:54
@@ -5852,6 +5864,7 @@
 [/9951.cc/]127.0.0.1:54
 [/99520.love/]127.0.0.1:54
 [/996.com/]127.0.0.1:54
+[/996007.icu/]127.0.0.1:54
 [/996404.xyz/]127.0.0.1:54
 [/9966333.com/]127.0.0.1:54
 [/9966886699.com/]127.0.0.1:54
@@ -6185,6 +6198,8 @@
 [/abnotebook.com/]127.0.0.1:54
 [/aboboo.com/]127.0.0.1:54
 [/aboilgame.com/]127.0.0.1:54
+[/aboutcg.com/]127.0.0.1:54
+[/aboutcg.net/]127.0.0.1:54
 [/aboutcg.org/]127.0.0.1:54
 [/aboutgk.com/]127.0.0.1:54
 [/aboutnew.net/]127.0.0.1:54
@@ -6218,6 +6233,7 @@
 [/accesspath.com/]127.0.0.1:54
 [/accgame.com/]127.0.0.1:54
 [/accio-ai.com/]127.0.0.1:54
+[/accio.com/]127.0.0.1:54
 [/acclb.com/]127.0.0.1:54
 [/accopower.com/]127.0.0.1:54
 [/accr.cc/]127.0.0.1:54
@@ -6253,6 +6269,7 @@
 [/acgmc.com/]127.0.0.1:54
 [/acgorg.com/]127.0.0.1:54
 [/acgres.com/]127.0.0.1:54
+[/acgsan.com/]127.0.0.1:54
 [/acgtubao.com/]127.0.0.1:54
 [/acgvideo.com/]127.0.0.1:54
 [/acgvr.com/]127.0.0.1:54
@@ -6761,6 +6778,7 @@
 [/ahtkg.com/]127.0.0.1:54
 [/ahtongyuan.com/]127.0.0.1:54
 [/ahtrq.com/]127.0.0.1:54
+[/ahtxxh.com/]127.0.0.1:54
 [/ahtxyyjt.com/]127.0.0.1:54
 [/ahtypg.com/]127.0.0.1:54
 [/ahubbs.com/]127.0.0.1:54
@@ -8042,6 +8060,7 @@
 [/anshibuff.com/]127.0.0.1:54
 [/anshiduo.com/]127.0.0.1:54
 [/anshig.com/]127.0.0.1:54
+[/anshinko.com/]127.0.0.1:54
 [/anshism.com/]127.0.0.1:54
 [/anshunfiber.com/]127.0.0.1:54
 [/anshunholdinggroup.com/]127.0.0.1:54
@@ -8169,6 +8188,7 @@
 [/anyunjianzhan.com/]127.0.0.1:54
 [/anyv.net/]127.0.0.1:54
 [/anyway.red/]127.0.0.1:54
+[/anywlan.com/]127.0.0.1:54
 [/anywood.com/]127.0.0.1:54
 [/anzerclub.com/]127.0.0.1:54
 [/anzext.com/]127.0.0.1:54
@@ -8190,6 +8210,7 @@
 [/aocde.com/]127.0.0.1:54
 [/aocdisplays.com/]127.0.0.1:54
 [/aocdn.com/]127.0.0.1:54
+[/aoch.com/]127.0.0.1:54
 [/aochengcdn.com/]127.0.0.1:54
 [/aocslb.com/]127.0.0.1:54
 [/aocter.net/]127.0.0.1:54
@@ -8405,6 +8426,7 @@
 [/appol.com/]127.0.0.1:54
 [/appollochina.com/]127.0.0.1:54
 [/appotronics.com/]127.0.0.1:54
+[/appqv.com/]127.0.0.1:54
 [/appracle.com/]127.0.0.1:54
 [/approvebook.com/]127.0.0.1:54
 [/apps121.com/]127.0.0.1:54
@@ -9324,6 +9346,7 @@
 [/baibu.com/]127.0.0.1:54
 [/baic-group.com/]127.0.0.1:54
 [/baicaf.com/]127.0.0.1:54
+[/baicai.com/]127.0.0.1:54
 [/baicaijie09.com/]127.0.0.1:54
 [/baicaio.com/]127.0.0.1:54
 [/baicaiyouxuan.com/]127.0.0.1:54
@@ -9482,6 +9505,7 @@
 [/baineng.cc/]127.0.0.1:54
 [/bainmedical.net/]127.0.0.1:54
 [/baiousen.com/]127.0.0.1:54
+[/baiozhuntuixing.com/]127.0.0.1:54
 [/baipu365.com/]127.0.0.1:54
 [/baiqian.com/]127.0.0.1:54
 [/baiqiangart.com/]127.0.0.1:54
@@ -9591,6 +9615,7 @@
 [/balance-net.com/]127.0.0.1:54
 [/balancer-sh.com/]127.0.0.1:54
 [/baldc.com/]127.0.0.1:54
+[/baldor-tech.com/]127.0.0.1:54
 [/baletu.com/]127.0.0.1:54
 [/balift.com/]127.0.0.1:54
 [/balihe.com/]127.0.0.1:54
@@ -10298,6 +10323,7 @@
 [/beijing-halfmarathon.com/]127.0.0.1:54
 [/beijing-hmo.com/]127.0.0.1:54
 [/beijing-hualian.com/]127.0.0.1:54
+[/beijing-kids.com/]127.0.0.1:54
 [/beijing-lipin.com/]127.0.0.1:54
 [/beijing-marathon.com/]127.0.0.1:54
 [/beijing-office.com/]127.0.0.1:54
@@ -10347,6 +10373,7 @@
 [/beinglab.com/]127.0.0.1:54
 [/beingmate.com/]127.0.0.1:54
 [/beipenggroup.com/]127.0.0.1:54
+[/beiqian.fun/]127.0.0.1:54
 [/beiqujy.com/]127.0.0.1:54
 [/beirangroup.com/]127.0.0.1:54
 [/beiren-tech.com/]127.0.0.1:54
@@ -10836,6 +10863,7 @@
 [/bigpt8.com/]127.0.0.1:54
 [/bigqiao.com/]127.0.0.1:54
 [/bigquant.com/]127.0.0.1:54
+[/bigrnet.com/]127.0.0.1:54
 [/bigtide.com/]127.0.0.1:54
 [/biguotk.com/]127.0.0.1:54
 [/bigwayseo.com/]127.0.0.1:54
@@ -12627,6 +12655,7 @@
 [/byguitar.com/]127.0.0.1:54
 [/bygw.net/]127.0.0.1:54
 [/byi.pw/]127.0.0.1:54
+[/byjd.com/]127.0.0.1:54
 [/bykszb.com/]127.0.0.1:54
 [/bylwcc.com/]127.0.0.1:54
 [/bylwjc.com/]127.0.0.1:54
@@ -12865,6 +12894,7 @@
 [/c4008.com/]127.0.0.1:54
 [/c4d.com/]127.0.0.1:54
 [/c4datc.com/]127.0.0.1:54
+[/c4dco.com/]127.0.0.1:54
 [/c4dpro.com/]127.0.0.1:54
 [/c4dsky.com/]127.0.0.1:54
 [/c4hcdn.com/]127.0.0.1:54
@@ -13162,6 +13192,7 @@
 [/canrill.com/]127.0.0.1:54
 [/cansee.net/]127.0.0.1:54
 [/cansemitech.com/]127.0.0.1:54
+[/cansine.com/]127.0.0.1:54
 [/cantoge.com/]127.0.0.1:54
 [/cantonbio.com/]127.0.0.1:54
 [/cantonde.com/]127.0.0.1:54
@@ -13919,6 +13950,7 @@
 [/cdndm.com/]127.0.0.1:54
 [/cdndm5.com/]127.0.0.1:54
 [/cdndm5.net/]127.0.0.1:54
+[/cdndns.vip/]127.0.0.1:54
 [/cdndns1.com/]127.0.0.1:54
 [/cdndns2.com/]127.0.0.1:54
 [/cdndo.com/]127.0.0.1:54
@@ -14035,6 +14067,7 @@
 [/cdsb.mobi/]127.0.0.1:54
 [/cdscdscdn.com/]127.0.0.1:54
 [/cdsenfa.com/]127.0.0.1:54
+[/cdsgsz.com/]127.0.0.1:54
 [/cdshishi.net/]127.0.0.1:54
 [/cdshx.com/]127.0.0.1:54
 [/cdsjjy.com/]127.0.0.1:54
@@ -14308,6 +14341,7 @@
 [/cfedu.net/]127.0.0.1:54
 [/cfei.net/]127.0.0.1:54
 [/cfej.net/]127.0.0.1:54
+[/cfeks.com/]127.0.0.1:54
 [/cfeng.wang/]127.0.0.1:54
 [/cfgbj.com/]127.0.0.1:54
 [/cfgfr.com/]127.0.0.1:54
@@ -14412,6 +14446,7 @@
 [/cgtn.com/]127.0.0.1:54
 [/cgtsg.com/]127.0.0.1:54
 [/cgtyhk.com/]127.0.0.1:54
+[/cgtz.com/]127.0.0.1:54
 [/cguardian.com/]127.0.0.1:54
 [/cgufo.com/]127.0.0.1:54
 [/cguiw.com/]127.0.0.1:54
@@ -14457,12 +14492,14 @@
 [/chachengji.com/]127.0.0.1:54
 [/chacihai.com/]127.0.0.1:54
 [/chacuo.net/]127.0.0.1:54
+[/chadianhua.net/]127.0.0.1:54
 [/chaej.com/]127.0.0.1:54
 [/chafanhou.com/]127.0.0.1:54
 [/chagee.com/]127.0.0.1:54
 [/chahua.org/]127.0.0.1:54
 [/chahui.com/]127.0.0.1:54
 [/chahuo.com/]127.0.0.1:54
+[/chaic.com/]127.0.0.1:54
 [/chaichefang.com/]127.0.0.1:54
 [/chaiding.com/]127.0.0.1:54
 [/chaidongpower.com/]127.0.0.1:54
@@ -14480,6 +14517,7 @@
 [/chaishiguan.com/]127.0.0.1:54
 [/chaitin.com/]127.0.0.1:54
 [/chaizz.com/]127.0.0.1:54
+[/chajiage.com/]127.0.0.1:54
 [/chajian5.com/]127.0.0.1:54
 [/chajianxw.com/]127.0.0.1:54
 [/chajiayuan.com/]127.0.0.1:54
@@ -14819,6 +14857,7 @@
 [/chengdewater.com/]127.0.0.1:54
 [/chengdu-expat.com/]127.0.0.1:54
 [/chengduair.com/]127.0.0.1:54
+[/chengdubao.com/]127.0.0.1:54
 [/chengdufanyi.com/]127.0.0.1:54
 [/chengdun.com/]127.0.0.1:54
 [/chengdurail.com/]127.0.0.1:54
@@ -15495,6 +15534,7 @@
 [/chinagrazia.com/]127.0.0.1:54
 [/chinagreentown.com/]127.0.0.1:54
 [/chinagrowthcapital.com/]127.0.0.1:54
+[/chinagslb.com/]127.0.0.1:54
 [/chinagslb.net/]127.0.0.1:54
 [/chinagsrc.com/]127.0.0.1:54
 [/chinagungho.org/]127.0.0.1:54
@@ -15751,6 +15791,7 @@
 [/chinarta.com/]127.0.0.1:54
 [/chinartlaw.com/]127.0.0.1:54
 [/chinarun.com/]127.0.0.1:54
+[/chinarunau.com/]127.0.0.1:54
 [/chinarzfh.com/]127.0.0.1:54
 [/chinasalestore.com/]127.0.0.1:54
 [/chinasanbai.com/]127.0.0.1:54
@@ -16143,6 +16184,7 @@
 [/christophero.xyz/]127.0.0.1:54
 [/chrmn.com/]127.0.0.1:54
 [/chrome64.com/]127.0.0.1:54
+[/chromecj.com/]127.0.0.1:54
 [/chromedownloads.net/]127.0.0.1:54
 [/chromegw.com/]127.0.0.1:54
 [/chronusartcenter.org/]127.0.0.1:54
@@ -19152,6 +19194,7 @@
 [/cssbkj.com/]127.0.0.1:54
 [/cssbyy.com/]127.0.0.1:54
 [/cssccq.com/]127.0.0.1:54
+[/csscia.com/]127.0.0.1:54
 [/csscmall.com/]127.0.0.1:54
 [/cssdsyy.com/]127.0.0.1:54
 [/csseplastic.com/]127.0.0.1:54
@@ -19415,6 +19458,7 @@
 [/cuiruo.com/]127.0.0.1:54
 [/cuiuc.com/]127.0.0.1:54
 [/cuiv.com/]127.0.0.1:54
+[/cuixingreen.com/]127.0.0.1:54
 [/cuiyongjian.com/]127.0.0.1:54
 [/cujs.com/]127.0.0.1:54
 [/cuketest.com/]127.0.0.1:54
@@ -19805,6 +19849,7 @@
 [/czws.com/]127.0.0.1:54
 [/czwxbyq.com/]127.0.0.1:54
 [/czwxtz.com/]127.0.0.1:54
+[/czxiu.com/]127.0.0.1:54
 [/czxixi.com/]127.0.0.1:54
 [/czxr.net/]127.0.0.1:54
 [/czxthmls.com/]127.0.0.1:54
@@ -20281,6 +20326,7 @@
 [/daren.today/]127.0.0.1:54
 [/darenfund.com/]127.0.0.1:54
 [/darensky.com/]127.0.0.1:54
+[/dareu.com/]127.0.0.1:54
 [/darewayhealth.com/]127.0.0.1:54
 [/darkmi.com/]127.0.0.1:54
 [/darknight.games/]127.0.0.1:54
@@ -20380,6 +20426,7 @@
 [/davincimotor.com/]127.0.0.1:54
 [/davost.com/]127.0.0.1:54
 [/davycloud.com/]127.0.0.1:54
+[/dawangling.com/]127.0.0.1:54
 [/dawawa.com/]127.0.0.1:54
 [/daweiai.com/]127.0.0.1:54
 [/daweijita.com/]127.0.0.1:54
@@ -20531,6 +20578,7 @@
 [/dbmailserver.com/]127.0.0.1:54
 [/dbmall.com/]127.0.0.1:54
 [/dbmeta.net/]127.0.0.1:54
+[/dbnuo.com/]127.0.0.1:54
 [/dbparking.com/]127.0.0.1:54
 [/dbs724.com/]127.0.0.1:54
 [/dbscar.com/]127.0.0.1:54
@@ -21234,6 +21282,7 @@
 [/dianjiangrcw.com/]127.0.0.1:54
 [/dianjihr.com/]127.0.0.1:54
 [/dianjingzhe.com/]127.0.0.1:54
+[/dianjiqi.com/]127.0.0.1:54
 [/diankeji.com/]127.0.0.1:54
 [/dianlanbao.com/]127.0.0.1:54
 [/dianlanyibiao.com/]127.0.0.1:54
@@ -22262,6 +22311,7 @@
 [/dovesky.com/]127.0.0.1:54
 [/dowater.com/]127.0.0.1:54
 [/dowaytech.com/]127.0.0.1:54
+[/dowebok.com/]127.0.0.1:54
 [/doweidu.com/]127.0.0.1:54
 [/down10s.com/]127.0.0.1:54
 [/down123.cc/]127.0.0.1:54
@@ -24420,6 +24470,7 @@
 [/etiantian.com/]127.0.0.1:54
 [/etiantian.net/]127.0.0.1:54
 [/etimbre.cc/]127.0.0.1:54
+[/etitgo.com/]127.0.0.1:54
 [/etiv.me/]127.0.0.1:54
 [/etjournals.com/]127.0.0.1:54
 [/etmoc.com/]127.0.0.1:54
@@ -24556,6 +24607,7 @@
 [/evhzzh.com/]127.0.0.1:54
 [/evideostb.com/]127.0.0.1:54
 [/evileyesaint.com/]127.0.0.1:54
+[/evilleaker.com/]127.0.0.1:54
 [/evisa99.com/]127.0.0.1:54
 [/evisionics.com/]127.0.0.1:54
 [/evketang.com/]127.0.0.1:54
@@ -24575,6 +24627,7 @@
 [/ew80.com/]127.0.0.1:54
 [/ew80.net/]127.0.0.1:54
 [/ew80yun.com/]127.0.0.1:54
+[/ewaga.com/]127.0.0.1:54
 [/ewang.com/]127.0.0.1:54
 [/ewaninfo.com/]127.0.0.1:54
 [/ewarecomputer.com/]127.0.0.1:54
@@ -25337,6 +25390,7 @@
 [/feelchat.net/]127.0.0.1:54
 [/feelec.net/]127.0.0.1:54
 [/feelfish.com/]127.0.0.1:54
+[/feelsoar.com/]127.0.0.1:54
 [/feeprint.com/]127.0.0.1:54
 [/feesing.com/]127.0.0.1:54
 [/feeyan.com/]127.0.0.1:54
@@ -25476,6 +25530,7 @@
 [/feiyu.com/]127.0.0.1:54
 [/feiyuapi.com/]127.0.0.1:54
 [/feiyue15.com/]127.0.0.1:54
+[/feiyunjs.com/]127.0.0.1:54
 [/feizan.com/]127.0.0.1:54
 [/feizhaojun.com/]127.0.0.1:54
 [/feizhiyi.com/]127.0.0.1:54
@@ -26141,6 +26196,7 @@
 [/flytexpress.com/]127.0.0.1:54
 [/flzc.com/]127.0.0.1:54
 [/flzhan.com/]127.0.0.1:54
+[/fm-uivs.com/]127.0.0.1:54
 [/fm-vip.com/]127.0.0.1:54
 [/fm058.com/]127.0.0.1:54
 [/fm0754.com/]127.0.0.1:54
@@ -26914,6 +26970,7 @@
 [/fxe0898.com/]127.0.0.1:54
 [/fxeyee.com/]127.0.0.1:54
 [/fxfcyy.com/]127.0.0.1:54
+[/fxgz8.com/]127.0.0.1:54
 [/fxhaoke.com/]127.0.0.1:54
 [/fxian.org/]127.0.0.1:54
 [/fxiaoke.com/]127.0.0.1:54
@@ -28319,6 +28376,7 @@
 [/ggjpay.com/]127.0.0.1:54
 [/ggjrw.com/]127.0.0.1:54
 [/ggjstz.com/]127.0.0.1:54
+[/ggjszp.com/]127.0.0.1:54
 [/ggjt.com/]127.0.0.1:54
 [/ggjtfw.com/]127.0.0.1:54
 [/ggkuai.com/]127.0.0.1:54
@@ -29419,6 +29477,7 @@
 [/grksc.com/]127.0.0.1:54
 [/grmxdy.com/]127.0.0.1:54
 [/grnuo.com/]127.0.0.1:54
+[/groad.net/]127.0.0.1:54
 [/groovymedicine.com/]127.0.0.1:54
 [/grouk.com/]127.0.0.1:54
 [/groundsun.com/]127.0.0.1:54
@@ -30089,6 +30148,7 @@
 [/gupowang.com/]127.0.0.1:54
 [/gupt.net/]127.0.0.1:54
 [/gupzs.com/]127.0.0.1:54
+[/guqiankun.com/]127.0.0.1:54
 [/guqiu.com/]127.0.0.1:54
 [/guqu.net/]127.0.0.1:54
 [/guronge.com/]127.0.0.1:54
@@ -30125,6 +30185,7 @@
 [/gvgoo.com/]127.0.0.1:54
 [/gvi-tech.com/]127.0.0.1:54
 [/gvlocalization.com/]127.0.0.1:54
+[/gw-ec.com/]127.0.0.1:54
 [/gw66.vip/]127.0.0.1:54
 [/gwacoe.com/]127.0.0.1:54
 [/gwamcc.com/]127.0.0.1:54
@@ -30364,6 +30425,7 @@
 [/gxdetdq.com/]127.0.0.1:54
 [/gxdfzx.com/]127.0.0.1:54
 [/gxdhgy.com/]127.0.0.1:54
+[/gxdhhb.com/]127.0.0.1:54
 [/gxdhyy.com/]127.0.0.1:54
 [/gxdiba.com/]127.0.0.1:54
 [/gxdicai.com/]127.0.0.1:54
@@ -30546,6 +30608,7 @@
 [/gxgpo.com/]127.0.0.1:54
 [/gxgpzhtc.com/]127.0.0.1:54
 [/gxgqdz.com/]127.0.0.1:54
+[/gxgqsn.com/]127.0.0.1:54
 [/gxgrasp.com/]127.0.0.1:54
 [/gxgree.com/]127.0.0.1:54
 [/gxgrtech.com/]127.0.0.1:54
@@ -30675,6 +30738,7 @@
 [/gxhrkj.com/]127.0.0.1:54
 [/gxhs.site/]127.0.0.1:54
 [/gxhsba.com/]127.0.0.1:54
+[/gxhsry.com/]127.0.0.1:54
 [/gxhsshj.com/]127.0.0.1:54
 [/gxhsshjzl.com/]127.0.0.1:54
 [/gxhstars.com/]127.0.0.1:54
@@ -31150,6 +31214,7 @@
 [/gxoulian.com/]127.0.0.1:54
 [/gxouwen.com/]127.0.0.1:54
 [/gxp2.com/]127.0.0.1:54
+[/gxpanda.com/]127.0.0.1:54
 [/gxpangbo.com/]127.0.0.1:54
 [/gxpbs.com/]127.0.0.1:54
 [/gxpeh.com/]127.0.0.1:54
@@ -31236,6 +31301,7 @@
 [/gxrnzb.com/]127.0.0.1:54
 [/gxroad.com/]127.0.0.1:54
 [/gxrongpin.com/]127.0.0.1:54
+[/gxrongwang.com/]127.0.0.1:54
 [/gxrqsjhz.com/]127.0.0.1:54
 [/gxrsjc.com/]127.0.0.1:54
 [/gxrskyy.com/]127.0.0.1:54
@@ -31501,6 +31567,7 @@
 [/gxxin.com/]127.0.0.1:54
 [/gxxingfu.com/]127.0.0.1:54
 [/gxxingxing.com/]127.0.0.1:54
+[/gxxingyao.com/]127.0.0.1:54
 [/gxxinhui.com/]127.0.0.1:54
 [/gxxinrui.net/]127.0.0.1:54
 [/gxxinxiang.com/]127.0.0.1:54
@@ -31965,6 +32032,7 @@
 [/gzdysx.com/]127.0.0.1:54
 [/gzebpubservice.com/]127.0.0.1:54
 [/gzedu.com/]127.0.0.1:54
+[/gzeic.com/]127.0.0.1:54
 [/gzenxx.com/]127.0.0.1:54
 [/gzeryun.com/]127.0.0.1:54
 [/gzexpo.com/]127.0.0.1:54
@@ -32419,6 +32487,7 @@
 [/h5-share.com/]127.0.0.1:54
 [/h5-x.com/]127.0.0.1:54
 [/h5-yes.com/]127.0.0.1:54
+[/h5.net/]127.0.0.1:54
 [/h51h.com/]127.0.0.1:54
 [/h55u.com/]127.0.0.1:54
 [/h576.com/]127.0.0.1:54
@@ -32670,6 +32739,7 @@
 [/haishiyiliao.com/]127.0.0.1:54
 [/haishui.cc/]127.0.0.1:54
 [/haishun.com/]127.0.0.1:54
+[/haishuokj.com/]127.0.0.1:54
 [/haishuu.com/]127.0.0.1:54
 [/haita.io/]127.0.0.1:54
 [/haita.tv/]127.0.0.1:54
@@ -32735,6 +32805,7 @@
 [/haiyisoft-gz.com/]127.0.0.1:54
 [/haiyisoft.com/]127.0.0.1:54
 [/haiymobi.com/]127.0.0.1:54
+[/haiyong.site/]127.0.0.1:54
 [/haiyuetechltd.com/]127.0.0.1:54
 [/haizhanweb.com/]127.0.0.1:54
 [/haizhenzhu.com/]127.0.0.1:54
@@ -32865,6 +32936,7 @@
 [/hanjiaying.com/]127.0.0.1:54
 [/hanjjl.com/]127.0.0.1:54
 [/hankaiacademy.com/]127.0.0.1:54
+[/hankaikeji.com/]127.0.0.1:54
 [/hankchina.com/]127.0.0.1:54
 [/hanke1688.com/]127.0.0.1:54
 [/hankemaoyi.com/]127.0.0.1:54
@@ -33027,6 +33099,7 @@
 [/haofenshu.com/]127.0.0.1:54
 [/haofly.net/]127.0.0.1:54
 [/haofs.com/]127.0.0.1:54
+[/haofz.com/]127.0.0.1:54
 [/haogebbk.com/]127.0.0.1:54
 [/haogedu.com/]127.0.0.1:54
 [/haogongzhang.com/]127.0.0.1:54
@@ -33228,6 +33301,7 @@
 [/happycodeboy.com/]127.0.0.1:54
 [/happydino.com/]127.0.0.1:54
 [/happyelements.com/]127.0.0.1:54
+[/happyev.com/]127.0.0.1:54
 [/happyjuzi.com/]127.0.0.1:54
 [/happylivelife.com/]127.0.0.1:54
 [/happymmall.com/]127.0.0.1:54
@@ -33240,6 +33314,7 @@
 [/happyya.com/]127.0.0.1:54
 [/hapying.com/]127.0.0.1:54
 [/haqu.com/]127.0.0.1:54
+[/haquan.cc/]127.0.0.1:54
 [/harbin-electric.com/]127.0.0.1:54
 [/harborhousehome.com/]127.0.0.1:54
 [/harbourmooc.com/]127.0.0.1:54
@@ -33473,7 +33548,6 @@
 [/hbjomay.com/]127.0.0.1:54
 [/hbjpim.com/]127.0.0.1:54
 [/hbjsinfo.com/]127.0.0.1:54
-[/hbjsxg.com/]127.0.0.1:54
 [/hbjtjsjt.com/]127.0.0.1:54
 [/hbjttz.com/]127.0.0.1:54
 [/hbjtwljtyxgs.com/]127.0.0.1:54
@@ -33532,6 +33606,7 @@
 [/hbpukang.com/]127.0.0.1:54
 [/hbpx.net/]127.0.0.1:54
 [/hbqcxy.com/]127.0.0.1:54
+[/hbqingteng.com/]127.0.0.1:54
 [/hbqmys.com/]127.0.0.1:54
 [/hbqndc.com/]127.0.0.1:54
 [/hbqtgg.com/]127.0.0.1:54
@@ -34496,6 +34571,7 @@
 [/hftx-jt.com/]127.0.0.1:54
 [/hfw.cc/]127.0.0.1:54
 [/hfx.net/]127.0.0.1:54
+[/hfxczj.com/]127.0.0.1:54
 [/hfyestar.com/]127.0.0.1:54
 [/hfykd.com/]127.0.0.1:54
 [/hfykt.com/]127.0.0.1:54
@@ -35214,6 +35290,7 @@
 [/hndlks.com/]127.0.0.1:54
 [/hndnews.com/]127.0.0.1:54
 [/hndpf.org/]127.0.0.1:54
+[/hndpx.com/]127.0.0.1:54
 [/hnds88.com/]127.0.0.1:54
 [/hndscg.com/]127.0.0.1:54
 [/hndsyy.com/]127.0.0.1:54
@@ -36012,6 +36089,7 @@
 [/hq-minerals.com/]127.0.0.1:54
 [/hq0564.com/]127.0.0.1:54
 [/hq114.net/]127.0.0.1:54
+[/hqbnb.com/]127.0.0.1:54
 [/hqbuy.com/]127.0.0.1:54
 [/hqbuycdn.com/]127.0.0.1:54
 [/hqc-china.com/]127.0.0.1:54
@@ -37368,6 +37446,7 @@
 [/huwi8.com/]127.0.0.1:54
 [/hux6.com/]127.0.0.1:54
 [/huxianwang.com/]127.0.0.1:54
+[/huxiaofan.com/]127.0.0.1:54
 [/huxiaoshi.com/]127.0.0.1:54
 [/huxiaoya.net/]127.0.0.1:54
 [/huxiji999.com/]127.0.0.1:54
@@ -38141,6 +38220,7 @@
 [/hzzzpt.com/]127.0.0.1:54
 [/i-520.net/]127.0.0.1:54
 [/i-amtr.com/]127.0.0.1:54
+[/i-bei.com/]127.0.0.1:54
 [/i-bestmind.com/]127.0.0.1:54
 [/i-bigdatas.net/]127.0.0.1:54
 [/i-conference.org/]127.0.0.1:54
@@ -39196,6 +39276,7 @@
 [/imgeek.org/]127.0.0.1:54
 [/imgets.com/]127.0.0.1:54
 [/imgii.com/]127.0.0.1:54
+[/imgkr.com/]127.0.0.1:54
 [/imgo.tv/]127.0.0.1:54
 [/imgsina.com/]127.0.0.1:54
 [/imgsohu.com/]127.0.0.1:54
@@ -39229,6 +39310,7 @@
 [/immusician.com/]127.0.0.1:54
 [/immviragroup.com/]127.0.0.1:54
 [/imnight.com/]127.0.0.1:54
+[/imnks.com/]127.0.0.1:54
 [/imobile-ent.com/]127.0.0.1:54
 [/imoe.me/]127.0.0.1:54
 [/imoe.tech/]127.0.0.1:54
@@ -39778,6 +39860,7 @@
 [/iqidian.com/]127.0.0.1:54
 [/iqihang.com/]127.0.0.1:54
 [/iqilu.com/]127.0.0.1:54
+[/iqilun.com/]127.0.0.1:54
 [/iqimengkj.com/]127.0.0.1:54
 [/iqinbao.com/]127.0.0.1:54
 [/iqingguo.com/]127.0.0.1:54
@@ -39980,6 +40063,7 @@
 [/isvjd.com/]127.0.0.1:54
 [/isvup.com/]127.0.0.1:54
 [/iswbm.com/]127.0.0.1:54
+[/isweek.com/]127.0.0.1:54
 [/iswifting.com/]127.0.0.1:54
 [/iswweb.com/]127.0.0.1:54
 [/isxtv.com/]127.0.0.1:54
@@ -40849,6 +40933,7 @@
 [/jetechtool.com/]127.0.0.1:54
 [/jetgroup-cn.com/]127.0.0.1:54
 [/jetgroup-nb.com/]127.0.0.1:54
+[/jethro.fun/]127.0.0.1:54
 [/jetlogistic.com/]127.0.0.1:54
 [/jetmobo.com/]127.0.0.1:54
 [/jetsum.com/]127.0.0.1:54
@@ -41634,6 +41719,7 @@
 [/jinfengpaint.com/]127.0.0.1:54
 [/jinfengwine.com/]127.0.0.1:54
 [/jinfuzi.com/]127.0.0.1:54
+[/jing-tong.com/]127.0.0.1:54
 [/jing-xian.com/]127.0.0.1:54
 [/jingangfuhui.com/]127.0.0.1:54
 [/jingangjing.net/]127.0.0.1:54
@@ -41697,6 +41783,7 @@
 [/jingkebio.com/]127.0.0.1:54
 [/jingkeleici.com/]127.0.0.1:54
 [/jingkeyiqi.com/]127.0.0.1:54
+[/jingkids.com/]127.0.0.1:54
 [/jingkunagro.com/]127.0.0.1:54
 [/jinglawyer.com/]127.0.0.1:54
 [/jingliangad.com/]127.0.0.1:54
@@ -41750,6 +41837,7 @@
 [/jingwacenter.com/]127.0.0.1:54
 [/jingwah.com/]127.0.0.1:54
 [/jingweizhichuang.com/]127.0.0.1:54
+[/jingwuhui.com/]127.0.0.1:54
 [/jingwxcx.com/]127.0.0.1:54
 [/jingxi.com/]127.0.0.1:54
 [/jingxi.net/]127.0.0.1:54
@@ -41816,6 +41904,7 @@
 [/jinjie.tech/]127.0.0.1:54
 [/jinjiedu.com/]127.0.0.1:54
 [/jinjieshengwu.com/]127.0.0.1:54
+[/jinkaijia.com/]127.0.0.1:54
 [/jinkan.org/]127.0.0.1:54
 [/jinkanghospital.com/]127.0.0.1:54
 [/jinkaoedu.com/]127.0.0.1:54
@@ -41856,6 +41945,7 @@
 [/jinma-int.com/]127.0.0.1:54
 [/jinmabrand.com/]127.0.0.1:54
 [/jinmajia.com/]127.0.0.1:54
+[/jinmalvyou.com/]127.0.0.1:54
 [/jinmao-ti.com/]127.0.0.1:54
 [/jinmao88.com/]127.0.0.1:54
 [/jinmaodigital.com/]127.0.0.1:54
@@ -41963,6 +42053,7 @@
 [/jinxuliang.com/]127.0.0.1:54
 [/jinxun.cc/]127.0.0.1:54
 [/jinyaco.com/]127.0.0.1:54
+[/jinyafu.com/]127.0.0.1:54
 [/jinyedaojia.com/]127.0.0.1:54
 [/jinyici.com/]127.0.0.1:54
 [/jinyidun.com/]127.0.0.1:54
@@ -42104,6 +42195,7 @@
 [/jiuhuang.com/]127.0.0.1:54
 [/jiuhuaqifu.com/]127.0.0.1:54
 [/jiuhuashan.cc/]127.0.0.1:54
+[/jiuhuishou.com/]127.0.0.1:54
 [/jiuishizanjin.com/]127.0.0.1:54
 [/jiujiange.com/]127.0.0.1:54
 [/jiujiangjx.com/]127.0.0.1:54
@@ -42172,6 +42264,7 @@
 [/jiuxinsolar.com/]127.0.0.1:54
 [/jiuxu.com/]127.0.0.1:54
 [/jiuxusb.com/]127.0.0.1:54
+[/jiuyan.info/]127.0.0.1:54
 [/jiuyanchuanmei.com/]127.0.0.1:54
 [/jiuyang.com/]127.0.0.1:54
 [/jiuyangongshe.com/]127.0.0.1:54
@@ -42934,6 +43027,7 @@
 [/js-jwt.com/]127.0.0.1:54
 [/js-leader.com/]127.0.0.1:54
 [/js-lottery.com/]127.0.0.1:54
+[/js-paper.com/]127.0.0.1:54
 [/js-rongzheng.com/]127.0.0.1:54
 [/js-seeker.com/]127.0.0.1:54
 [/js-shenghang.com/]127.0.0.1:54
@@ -42998,6 +43092,7 @@
 [/jscts.com/]127.0.0.1:54
 [/jsd-jasper.com/]127.0.0.1:54
 [/jsd.cc/]127.0.0.1:54
+[/jsd2021.com/]127.0.0.1:54
 [/jsddbs.com/]127.0.0.1:54
 [/jsddhjt.com/]127.0.0.1:54
 [/jsddz.net/]127.0.0.1:54
@@ -43053,6 +43148,7 @@
 [/jsgh.org/]127.0.0.1:54
 [/jsghfw.com/]127.0.0.1:54
 [/jsgho.com/]127.0.0.1:54
+[/jsghx.com/]127.0.0.1:54
 [/jsgian.com/]127.0.0.1:54
 [/jsgjksl.com/]127.0.0.1:54
 [/jsgjl.net/]127.0.0.1:54
@@ -43762,6 +43858,7 @@
 [/justep.com/]127.0.0.1:54
 [/justering.com/]127.0.0.1:54
 [/justinbot.com/]127.0.0.1:54
+[/justlove.work/]127.0.0.1:54
 [/justpodmedia.com/]127.0.0.1:54
 [/justtop.com/]127.0.0.1:54
 [/justwe.site/]127.0.0.1:54
@@ -43789,6 +43886,7 @@
 [/juyang-chem.com/]127.0.0.1:54
 [/juyebwg.com/]127.0.0.1:54
 [/juyingele.com/]127.0.0.1:54
+[/juyingonline.com/]127.0.0.1:54
 [/juyoubao.com/]127.0.0.1:54
 [/juyouqu.com/]127.0.0.1:54
 [/juyoutang.com/]127.0.0.1:54
@@ -43851,6 +43949,7 @@
 [/jwyun.net/]127.0.0.1:54
 [/jwzshop.com/]127.0.0.1:54
 [/jwzykg.com/]127.0.0.1:54
+[/jx-189.com/]127.0.0.1:54
 [/jx-bank.com/]127.0.0.1:54
 [/jx09.com/]127.0.0.1:54
 [/jx116114.com/]127.0.0.1:54
@@ -44179,6 +44278,7 @@
 [/jz6868.com/]127.0.0.1:54
 [/jz68888.com/]127.0.0.1:54
 [/jzac.org/]127.0.0.1:54
+[/jzagile.com/]127.0.0.1:54
 [/jzb.com/]127.0.0.1:54
 [/jzbar.net/]127.0.0.1:54
 [/jzbull.com/]127.0.0.1:54
@@ -44273,6 +44373,7 @@
 [/k1u.com/]127.0.0.1:54
 [/k1wave.com/]127.0.0.1:54
 [/k2os.com/]127.0.0.1:54
+[/k366.com/]127.0.0.1:54
 [/k3cdn.com/]127.0.0.1:54
 [/k3yes.com/]127.0.0.1:54
 [/k518.com/]127.0.0.1:54
@@ -44284,6 +44385,7 @@
 [/k8k8k8.com/]127.0.0.1:54
 [/k8ser.com/]127.0.0.1:54
 [/k8smeetup.com/]127.0.0.1:54
+[/k913.com/]127.0.0.1:54
 [/ka016.com/]127.0.0.1:54
 [/ka20.com/]127.0.0.1:54
 [/kaaass.net/]127.0.0.1:54
@@ -44430,6 +44532,7 @@
 [/kalcaddle.com/]127.0.0.1:54
 [/kaleesh.com/]127.0.0.1:54
 [/kalefans.com/]127.0.0.1:54
+[/kalegou.com/]127.0.0.1:54
 [/kalifang.com/]127.0.0.1:54
 [/kaliorg.com/]127.0.0.1:54
 [/kalugaqueen.com/]127.0.0.1:54
@@ -47404,6 +47507,7 @@
 [/lichiwei.com/]127.0.0.1:54
 [/lichong.work/]127.0.0.1:54
 [/lichuang.ren/]127.0.0.1:54
+[/licic.net/]127.0.0.1:54
 [/lickeji.com/]127.0.0.1:54
 [/lickscreen.com/]127.0.0.1:54
 [/licqi.com/]127.0.0.1:54
@@ -47541,6 +47645,7 @@
 [/liketm.com/]127.0.0.1:54
 [/liketry.com/]127.0.0.1:54
 [/likingfit.com/]127.0.0.1:54
+[/likuso.com/]127.0.0.1:54
 [/lilaigroup.com/]127.0.0.1:54
 [/lilanz.com/]127.0.0.1:54
 [/lili.cc/]127.0.0.1:54
@@ -47607,6 +47712,7 @@
 [/linggu.com/]127.0.0.1:54
 [/linghitai.com/]127.0.0.1:54
 [/linghonggroup.com/]127.0.0.1:54
+[/linghua-logistics.com/]127.0.0.1:54
 [/linghuoai.com/]127.0.0.1:54
 [/lingji666.com/]127.0.0.1:54
 [/lingjiaocheng.com/]127.0.0.1:54
@@ -48638,6 +48744,7 @@
 [/lqrcb.com/]127.0.0.1:54
 [/lqsbcl.net/]127.0.0.1:54
 [/lqschool.net/]127.0.0.1:54
+[/lqsilicon.com/]127.0.0.1:54
 [/lqtzjy.com/]127.0.0.1:54
 [/lqwang.com/]127.0.0.1:54
 [/lqxcl.com/]127.0.0.1:54
@@ -48712,6 +48819,7 @@
 [/lskong.com/]127.0.0.1:54
 [/lslfs.com/]127.0.0.1:54
 [/lslgzn.com/]127.0.0.1:54
+[/lslihai.com/]127.0.0.1:54
 [/lsmaps.com/]127.0.0.1:54
 [/lsmtjy.com/]127.0.0.1:54
 [/lsnm.com/]127.0.0.1:54
@@ -48779,6 +48887,7 @@
 [/ltkgjt.com/]127.0.0.1:54
 [/ltkqjt.com/]127.0.0.1:54
 [/ltl5210.com/]127.0.0.1:54
+[/ltld.net/]127.0.0.1:54
 [/ltly.so/]127.0.0.1:54
 [/ltnic.com/]127.0.0.1:54
 [/ltoit.com/]127.0.0.1:54
@@ -48886,6 +48995,7 @@
 [/lugouqiaojiu.com/]127.0.0.1:54
 [/luguisc.com/]127.0.0.1:54
 [/luhai.net/]127.0.0.1:54
+[/luhaioil.com/]127.0.0.1:54
 [/luhao198.com/]127.0.0.1:54
 [/luhaoche.com/]127.0.0.1:54
 [/luhehospital.com/]127.0.0.1:54
@@ -49106,8 +49216,10 @@
 [/lvye.com/]127.0.0.1:54
 [/lvyestudy.com/]127.0.0.1:54
 [/lvyidoor.com/]127.0.0.1:54
+[/lvyinba.com/]127.0.0.1:54
 [/lvyou168.net/]127.0.0.1:54
 [/lvyoubei.com/]127.0.0.1:54
+[/lvyouf.com/]127.0.0.1:54
 [/lvyounong.com/]127.0.0.1:54
 [/lvyouw.net/]127.0.0.1:54
 [/lvysz.com/]127.0.0.1:54
@@ -49497,6 +49609,7 @@
 [/lztvnet.com/]127.0.0.1:54
 [/lztx123.com/]127.0.0.1:54
 [/lztzgroup.com/]127.0.0.1:54
+[/lzwls.com/]127.0.0.1:54
 [/lzwopu.com/]127.0.0.1:54
 [/lzwsgs.com/]127.0.0.1:54
 [/lzwx.com/]127.0.0.1:54
@@ -50328,6 +50441,7 @@
 [/mechr.com/]127.0.0.1:54
 [/mechrevo.com/]127.0.0.1:54
 [/mecoxlane.com/]127.0.0.1:54
+[/mecru.com/]127.0.0.1:54
 [/mecsz.com/]127.0.0.1:54
 [/med-123.com/]127.0.0.1:54
 [/med-water.com/]127.0.0.1:54
@@ -50703,6 +50817,7 @@
 [/mengte.online/]127.0.0.1:54
 [/mengtian.com/]127.0.0.1:54
 [/mengtuoshi.wang/]127.0.0.1:54
+[/mengvlog.com/]127.0.0.1:54
 [/mengxiang.com/]127.0.0.1:54
 [/mengxintianxia.com/]127.0.0.1:54
 [/mengxyz.com/]127.0.0.1:54
@@ -50743,6 +50858,7 @@
 [/merryhome.com/]127.0.0.1:54
 [/mescroll.com/]127.0.0.1:54
 [/meshiot.com/]127.0.0.1:54
+[/meshy.team/]127.0.0.1:54
 [/mesince.com/]127.0.0.1:54
 [/mesnac.com/]127.0.0.1:54
 [/mesresearch.com/]127.0.0.1:54
@@ -51295,6 +51411,7 @@
 [/minibai.com/]127.0.0.1:54
 [/minibg.com/]127.0.0.1:54
 [/miniblink.net/]127.0.0.1:54
+[/minidaxue.com/]127.0.0.1:54
 [/minidso.com/]127.0.0.1:54
 [/minieye.cc/]127.0.0.1:54
 [/minieye.tech/]127.0.0.1:54
@@ -51419,6 +51536,7 @@
 [/mixbao.com/]127.0.0.1:54
 [/mixcapp.com/]127.0.0.1:54
 [/mixcm.com/]127.0.0.1:54
+[/mixdesk.net/]127.0.0.1:54
 [/mixdo.net/]127.0.0.1:54
 [/mixiaojin.com/]127.0.0.1:54
 [/mixin.cc/]127.0.0.1:54
@@ -52707,6 +52825,7 @@
 [/nagar-setu.com/]127.0.0.1:54
 [/nagcloudcs.com/]127.0.0.1:54
 [/nagezan.net/]127.0.0.1:54
+[/nagi.fun/]127.0.0.1:54
 [/nahuayuan.com/]127.0.0.1:54
 [/nahuiyi.com/]127.0.0.1:54
 [/nahuo8.com/]127.0.0.1:54
@@ -52917,6 +53036,7 @@
 [/nav-cn.com/]127.0.0.1:54
 [/navchina.com/]127.0.0.1:54
 [/navigastar.com/]127.0.0.1:54
+[/navimentum.com/]127.0.0.1:54
 [/navinfo.com/]127.0.0.1:54
 [/naxcx.com/]127.0.0.1:54
 [/naxide.com/]127.0.0.1:54
@@ -53046,6 +53166,7 @@
 [/nbyouth.com/]127.0.0.1:54
 [/nbyyz.com/]127.0.0.1:54
 [/nbyzyy.com/]127.0.0.1:54
+[/nbzhongxin.com/]127.0.0.1:54
 [/nbzhuzhai.com/]127.0.0.1:54
 [/nbzjpc.com/]127.0.0.1:54
 [/nbzsq.com/]127.0.0.1:54
@@ -53387,6 +53508,7 @@
 [/newzgc.com/]127.0.0.1:54
 [/newzhongyuan.com/]127.0.0.1:54
 [/nexanl.com/]127.0.0.1:54
+[/nexmoe.com/]127.0.0.1:54
 [/next-bei.com/]127.0.0.1:54
 [/next-playground.com/]127.0.0.1:54
 [/nextclass.club/]127.0.0.1:54
@@ -54470,6 +54592,7 @@
 [/nnyunying.com/]127.0.0.1:54
 [/nnyy17.com/]127.0.0.1:54
 [/nnyypc.com/]127.0.0.1:54
+[/nnyyyy.com/]127.0.0.1:54
 [/nnzc.net/]127.0.0.1:54
 [/nnzdbz.com/]127.0.0.1:54
 [/nnzgh.org/]127.0.0.1:54
@@ -55526,6 +55649,7 @@
 [/orcadt.com/]127.0.0.1:54
 [/orchome.com/]127.0.0.1:54
 [/orcode.com/]127.0.0.1:54
+[/ordchaos.com/]127.0.0.1:54
 [/ordedr.com/]127.0.0.1:54
 [/orderorigin.com/]127.0.0.1:54
 [/ordinaryroad.tech/]127.0.0.1:54
@@ -55678,6 +55802,7 @@
 [/oupaigroup.com/]127.0.0.1:54
 [/oupeng.com/]127.0.0.1:54
 [/oupengcloud.net/]127.0.0.1:54
+[/oupula.com/]127.0.0.1:54
 [/our360vr.com/]127.0.0.1:54
 [/ourai.ws/]127.0.0.1:54
 [/ourail.com/]127.0.0.1:54
@@ -57681,6 +57806,7 @@
 [/qcymall.com/]127.0.0.1:54
 [/qcyuns.com/]127.0.0.1:54
 [/qd-metro.com/]127.0.0.1:54
+[/qd-mls.com/]127.0.0.1:54
 [/qd-weimob.com/]127.0.0.1:54
 [/qd.ink/]127.0.0.1:54
 [/qd0513.com/]127.0.0.1:54
@@ -57868,6 +57994,7 @@
 [/qh9y.com/]127.0.0.1:54
 [/qhangyun.com/]127.0.0.1:54
 [/qhass.org/]127.0.0.1:54
+[/qhball.com/]127.0.0.1:54
 [/qhbtv.com/]127.0.0.1:54
 [/qhcby.com/]127.0.0.1:54
 [/qhcdn.com/]127.0.0.1:54
@@ -58644,6 +58771,7 @@
 [/qjmotor.com/]127.0.0.1:54
 [/qjmotorlink.com/]127.0.0.1:54
 [/qjnice.com/]127.0.0.1:54
+[/qjren.com/]127.0.0.1:54
 [/qjsalia.com/]127.0.0.1:54
 [/qjsalib.com/]127.0.0.1:54
 [/qjsekq.com/]127.0.0.1:54
@@ -58698,6 +58826,7 @@
 [/qlivewebrtc2.com/]127.0.0.1:54
 [/qll-times.com/]127.0.0.1:54
 [/qlmec.com/]127.0.0.1:54
+[/qlmf.com/]127.0.0.1:54
 [/qlotc.net/]127.0.0.1:54
 [/qlrc.com/]127.0.0.1:54
 [/qlrc114.com/]127.0.0.1:54
@@ -58719,6 +58848,7 @@
 [/qm69.com/]127.0.0.1:54
 [/qm989.com/]127.0.0.1:54
 [/qmail.com/]127.0.0.1:54
+[/qmango.com/]127.0.0.1:54
 [/qmconfig.com/]127.0.0.1:54
 [/qmcro.com/]127.0.0.1:54
 [/qmei.me/]127.0.0.1:54
@@ -59632,7 +59762,6 @@
 [/qzccbank.com/]127.0.0.1:54
 [/qzchuxing.com/]127.0.0.1:54
 [/qzcklm.com/]127.0.0.1:54
-[/qzclfc.com/]127.0.0.1:54
 [/qzcns.com/]127.0.0.1:54
 [/qzct.net/]127.0.0.1:54
 [/qzda.com/]127.0.0.1:54
@@ -61392,6 +61521,7 @@
 [/sast.net/]127.0.0.1:54
 [/sat0.net/]127.0.0.1:54
 [/satgssb.com/]127.0.0.1:54
+[/sating-tech.com/]127.0.0.1:54
 [/sator.tech/]127.0.0.1:54
 [/satpro.com/]127.0.0.1:54
 [/satrip.com/]127.0.0.1:54
@@ -61918,6 +62048,7 @@
 [/sdbqfw.com/]127.0.0.1:54
 [/sdbx.org/]127.0.0.1:54
 [/sdbys.com/]127.0.0.1:54
+[/sdca119.com/]127.0.0.1:54
 [/sdcbcm.com/]127.0.0.1:54
 [/sdcbcnc.com/]127.0.0.1:54
 [/sdccg.com/]127.0.0.1:54
@@ -63300,6 +63431,7 @@
 [/shendatong.com/]127.0.0.1:54
 [/shendiaoqzj.com/]127.0.0.1:54
 [/shendoow.com/]127.0.0.1:54
+[/shenduliaojie.com/]127.0.0.1:54
 [/shenduwang.com/]127.0.0.1:54
 [/shenduxiyin.com/]127.0.0.1:54
 [/shengaohua.com/]127.0.0.1:54
@@ -63612,6 +63744,7 @@
 [/shidicn.com/]127.0.0.1:54
 [/shidoukeji.com/]127.0.0.1:54
 [/shidutuozhan.com/]127.0.0.1:54
+[/shiepmexpo.com/]127.0.0.1:54
 [/shifair.com/]127.0.0.1:54
 [/shifang.tech/]127.0.0.1:54
 [/shifansheng.com/]127.0.0.1:54
@@ -64053,6 +64186,7 @@
 [/shqkxh.org/]127.0.0.1:54
 [/shqmxx.com/]127.0.0.1:54
 [/shqncs.com/]127.0.0.1:54
+[/shqpxc.com/]127.0.0.1:54
 [/shqunlu.com/]127.0.0.1:54
 [/shqyg.com/]127.0.0.1:54
 [/shranji.com/]127.0.0.1:54
@@ -64305,6 +64439,7 @@
 [/shulex-voc.com/]127.0.0.1:54
 [/shulex.com/]127.0.0.1:54
 [/shuliangtec.com/]127.0.0.1:54
+[/shulidata.com/]127.0.0.1:54
 [/shuling.vip/]127.0.0.1:54
 [/shuliyun.com/]127.0.0.1:54
 [/shuma7.com/]127.0.0.1:54
@@ -65268,6 +65403,7 @@
 [/slbiop.com/]127.0.0.1:54
 [/slcad.com/]127.0.0.1:54
 [/slchos.com/]127.0.0.1:54
+[/slcyber.icu/]127.0.0.1:54
 [/sldhc.com/]127.0.0.1:54
 [/slduntong.com/]127.0.0.1:54
 [/sle.group/]127.0.0.1:54
@@ -65384,6 +65520,7 @@
 [/smdxx.com/]127.0.0.1:54
 [/sme-cn.com/]127.0.0.1:54
 [/sme8718.com/]127.0.0.1:54
+[/smebb.com/]127.0.0.1:54
 [/smec-cn.com/]127.0.0.1:54
 [/smedi.com/]127.0.0.1:54
 [/smei.net/]127.0.0.1:54
@@ -66085,6 +66222,7 @@
 [/spr-atm.com/]127.0.0.1:54
 [/sprda.org/]127.0.0.1:54
 [/spreadtrum.com/]127.0.0.1:54
+[/spreton.com/]127.0.0.1:54
 [/spring-mall.com/]127.0.0.1:54
 [/spring4all.com/]127.0.0.1:54
 [/spring56.com/]127.0.0.1:54
@@ -66104,6 +66242,7 @@
 [/sptccn.com/]127.0.0.1:54
 [/spthome.com/]127.0.0.1:54
 [/sptv-1.com/]127.0.0.1:54
+[/spug.cc/]127.0.0.1:54
 [/spvtime.com/]127.0.0.1:54
 [/spwj.com/]127.0.0.1:54
 [/spxgas.net/]127.0.0.1:54
@@ -66305,6 +66444,7 @@
 [/ssyzx.net/]127.0.0.1:54
 [/sszgit.com/]127.0.0.1:54
 [/sszhg.com/]127.0.0.1:54
+[/st-fg.com/]127.0.0.1:54
 [/st-jzx.com/]127.0.0.1:54
 [/st-recovery.com/]127.0.0.1:54
 [/st.com/]127.0.0.1:54
@@ -66886,6 +67026,7 @@
 [/sunwellpower.com/]127.0.0.1:54
 [/sunwin-china.com/]127.0.0.1:54
 [/sunwin2001.com/]127.0.0.1:54
+[/sunwinon.com/]127.0.0.1:54
 [/sunwoda.com/]127.0.0.1:54
 [/sunxiaoning.com/]127.0.0.1:54
 [/sunxisc.com/]127.0.0.1:54
@@ -67052,6 +67193,7 @@
 [/suzhoucitymarathon.com/]127.0.0.1:54
 [/suzhouexpo.com/]127.0.0.1:54
 [/suzhouhengtai.com/]127.0.0.1:54
+[/suzhouhui.com/]127.0.0.1:54
 [/suzhouleasing.com/]127.0.0.1:54
 [/suzhousj.com/]127.0.0.1:54
 [/suzhoutianqi114.com/]127.0.0.1:54
@@ -67168,6 +67310,7 @@
 [/sxcahosp.com/]127.0.0.1:54
 [/sxccb.com/]127.0.0.1:54
 [/sxcd-gyl.com/]127.0.0.1:54
+[/sxcgzh.com/]127.0.0.1:54
 [/sxchangshengjt.com/]127.0.0.1:54
 [/sxcig.com/]127.0.0.1:54
 [/sxcitygas.com/]127.0.0.1:54
@@ -67400,6 +67543,7 @@
 [/syfly007.com/]127.0.0.1:54
 [/syfw.com/]127.0.0.1:54
 [/syg315.com/]127.0.0.1:54
+[/sygcjs.com/]127.0.0.1:54
 [/sygcjsxh.com/]127.0.0.1:54
 [/sygd.com/]127.0.0.1:54
 [/syglyg.com/]127.0.0.1:54
@@ -67595,6 +67739,7 @@
 [/sz-yian.com/]127.0.0.1:54
 [/sz-ytq.com/]127.0.0.1:54
 [/sz-zhenghe.com/]127.0.0.1:54
+[/sz002329.com/]127.0.0.1:54
 [/sz0429.com/]127.0.0.1:54
 [/sz120.com/]127.0.0.1:54
 [/sz121.com/]127.0.0.1:54
@@ -67784,6 +67929,7 @@
 [/szggzy.com/]127.0.0.1:54
 [/szghedu.com/]127.0.0.1:54
 [/szgjtc.com/]127.0.0.1:54
+[/szgky.com/]127.0.0.1:54
 [/szgla.com/]127.0.0.1:54
 [/szglby.com/]127.0.0.1:54
 [/szgraphene.com/]127.0.0.1:54
@@ -67972,6 +68118,7 @@
 [/szlwtech.com/]127.0.0.1:54
 [/szlxl100.com/]127.0.0.1:54
 [/szlzsd.com/]127.0.0.1:54
+[/szmadigi.com/]127.0.0.1:54
 [/szmagellan.com/]127.0.0.1:54
 [/szmall.com/]127.0.0.1:54
 [/szmama.com/]127.0.0.1:54
@@ -69086,6 +69233,7 @@
 [/techug.com/]127.0.0.1:54
 [/techvisum.com/]127.0.0.1:54
 [/techwalker.com/]127.0.0.1:54
+[/techwell-cn.com/]127.0.0.1:54
 [/techwin.com/]127.0.0.1:54
 [/teclast.com/]127.0.0.1:54
 [/tecmz.com/]127.0.0.1:54
@@ -69486,6 +69634,7 @@
 [/tese5.com/]127.0.0.1:54
 [/tesegroup.com/]127.0.0.1:54
 [/tesegu.com/]127.0.0.1:54
+[/teshenqi.com/]127.0.0.1:54
 [/tesight.com/]127.0.0.1:54
 [/tesiro.com/]127.0.0.1:54
 [/tesolsh.com/]127.0.0.1:54
@@ -69585,6 +69734,7 @@
 [/tgpro.net/]127.0.0.1:54
 [/tgr365.com/]127.0.0.1:54
 [/tgslsst.com/]127.0.0.1:54
+[/tgstech.com/]127.0.0.1:54
 [/tgtianshanga.com/]127.0.0.1:54
 [/tgzhz.com/]127.0.0.1:54
 [/th-tencentclb.cloud/]127.0.0.1:54
@@ -69617,6 +69767,7 @@
 [/thearenacapital.com/]127.0.0.1:54
 [/theateliercouture.com/]127.0.0.1:54
 [/thebeastshop.com/]127.0.0.1:54
+[/thebeijinger.com/]127.0.0.1:54
 [/thebeijingnews.com/]127.0.0.1:54
 [/thebird-air.com/]127.0.0.1:54
 [/thebizark.com/]127.0.0.1:54
@@ -70098,6 +70249,7 @@
 [/tingbook.com/]127.0.0.1:54
 [/tingchewei.net/]127.0.0.1:54
 [/tingclass.com/]127.0.0.1:54
+[/tinghaohr.com/]127.0.0.1:54
 [/tinghongzz.com/]127.0.0.1:54
 [/tingjiandan.com/]127.0.0.1:54
 [/tingke8.com/]127.0.0.1:54
@@ -70474,6 +70626,7 @@
 [/tmmini.com/]127.0.0.1:54
 [/tmoxrobot.com/]127.0.0.1:54
 [/tmqmqj.com/]127.0.0.1:54
+[/tmrcw.com/]127.0.0.1:54
 [/tmrenergy.com/]127.0.0.1:54
 [/tms8.com/]127.0.0.1:54
 [/tmscnz.com/]127.0.0.1:54
@@ -70622,6 +70775,7 @@
 [/tongli.net/]127.0.0.1:54
 [/tongliangrc.com/]127.0.0.1:54
 [/tongliaowang.com/]127.0.0.1:54
+[/tonglichang.com/]127.0.0.1:54
 [/tonglingwulian.com/]127.0.0.1:54
 [/tongmengguo.com/]127.0.0.1:54
 [/tongoiltools.com/]127.0.0.1:54
@@ -71069,6 +71223,7 @@
 [/trendy-global.com/]127.0.0.1:54
 [/trenrde.com/]127.0.0.1:54
 [/tressgroup.com/]127.0.0.1:54
+[/tretars.com/]127.0.0.1:54
 [/trexiu.com/]127.0.0.1:54
 [/trfgvb.com/]127.0.0.1:54
 [/trfkyy.com/]127.0.0.1:54
@@ -71145,6 +71300,7 @@
 [/trueful.com/]127.0.0.1:54
 [/trueland.net/]127.0.0.1:54
 [/trueme.net/]127.0.0.1:54
+[/truerun.com/]127.0.0.1:54
 [/truesing.com/]127.0.0.1:54
 [/truestudio.tech/]127.0.0.1:54
 [/truimo.com/]127.0.0.1:54
@@ -71302,6 +71458,7 @@
 [/tszhjk.com/]127.0.0.1:54
 [/tszlsgs.com/]127.0.0.1:54
 [/tszxhosp.com/]127.0.0.1:54
+[/tt-ly.com/]127.0.0.1:54
 [/tt123.com/]127.0.0.1:54
 [/tt286.com/]127.0.0.1:54
 [/tt65org.com/]127.0.0.1:54
@@ -71721,6 +71878,7 @@
 [/txcx.com/]127.0.0.1:54
 [/txcxjd.com/]127.0.0.1:54
 [/txcxpt.com/]127.0.0.1:54
+[/txdai.com/]127.0.0.1:54
 [/txdl1.com/]127.0.0.1:54
 [/txdl1.net/]127.0.0.1:54
 [/txdl2.com/]127.0.0.1:54
@@ -73877,6 +74035,7 @@
 [/wang-nan.com/]127.0.0.1:54
 [/wang-russell.cc/]127.0.0.1:54
 [/wangaiche.com/]127.0.0.1:54
+[/wangamela.com/]127.0.0.1:54
 [/wangan.com/]127.0.0.1:54
 [/wanganke.com/]127.0.0.1:54
 [/wangcaio2o.com/]127.0.0.1:54
@@ -73956,11 +74115,13 @@
 [/wangyeyixia.com/]127.0.0.1:54
 [/wangyin.com/]127.0.0.1:54
 [/wangyinmao.com/]127.0.0.1:54
+[/wangyou.ink/]127.0.0.1:54
 [/wangyou2.com/]127.0.0.1:54
 [/wangyouhangkong.com/]127.0.0.1:54
 [/wangyuan.com/]127.0.0.1:54
 [/wangyuedaojia.com/]127.0.0.1:54
 [/wangyunchuan.com/]127.0.0.1:54
+[/wangyunf.com/]127.0.0.1:54
 [/wangyuwang.com/]127.0.0.1:54
 [/wangzhan31.com/]127.0.0.1:54
 [/wangzhan360.com/]127.0.0.1:54
@@ -74843,6 +75004,7 @@
 [/wenku.in/]127.0.0.1:54
 [/wenkunet.com/]127.0.0.1:54
 [/wenkuxiazai.net/]127.0.0.1:54
+[/wenlc.com/]127.0.0.1:54
 [/wenli-china.com/]127.0.0.1:54
 [/wenlian123.com/]127.0.0.1:54
 [/wenliangedu.com/]127.0.0.1:54
@@ -75098,6 +75260,7 @@
 [/whcibe.com/]127.0.0.1:54
 [/whcjfq.com/]127.0.0.1:54
 [/whcjkq.com/]127.0.0.1:54
+[/whcotton.com/]127.0.0.1:54
 [/whcsfzjt.com/]127.0.0.1:54
 [/whcst.com/]127.0.0.1:54
 [/whcsyc.com/]127.0.0.1:54
@@ -75478,6 +75641,7 @@
 [/willapps.com/]127.0.0.1:54
 [/willcdn.com/]127.0.0.1:54
 [/williameva.com/]127.0.0.1:54
+[/willingchem.com/]127.0.0.1:54
 [/willingchina.com/]127.0.0.1:54
 [/willnanobio.com/]127.0.0.1:54
 [/willsemi.com/]127.0.0.1:54
@@ -75562,6 +75726,7 @@
 [/winner-rbt.com/]127.0.0.1:54
 [/winner9.com/]127.0.0.1:54
 [/winnerholding.com/]127.0.0.1:54
+[/winnermicro.com/]127.0.0.1:54
 [/winnermicro.net/]127.0.0.1:54
 [/winnerracing.com/]127.0.0.1:54
 [/winnershang.com/]127.0.0.1:54
@@ -75768,6 +75933,7 @@
 [/wlaforum.com/]127.0.0.1:54
 [/wlai.vip/]127.0.0.1:54
 [/wlanbanlv.com/]127.0.0.1:54
+[/wlcbnews.com/]127.0.0.1:54
 [/wlcbw.com/]127.0.0.1:54
 [/wldmarket.com/]127.0.0.1:54
 [/wlds.net/]127.0.0.1:54
@@ -75991,6 +76157,7 @@
 [/wolei-tech.com/]127.0.0.1:54
 [/wolezhibo.com/]127.0.0.1:54
 [/wolfbolin.com/]127.0.0.1:54
+[/wolfcstech.com/]127.0.0.1:54
 [/wolfgo.com/]127.0.0.1:54
 [/wolfguandan-01.com/]127.0.0.1:54
 [/wolfguandan-02.com/]127.0.0.1:54
@@ -76989,6 +77156,7 @@
 [/wzright.com/]127.0.0.1:54
 [/wzrjsp.com/]127.0.0.1:54
 [/wzrm-hospital.com/]127.0.0.1:54
+[/wzrssip.com/]127.0.0.1:54
 [/wzrygcht.com/]127.0.0.1:54
 [/wzsee.com/]127.0.0.1:54
 [/wzshe.com/]127.0.0.1:54
@@ -77690,6 +77858,7 @@
 [/xiangqiai.com/]127.0.0.1:54
 [/xiangqianpos.com/]127.0.0.1:54
 [/xiangqigame.com/]127.0.0.1:54
+[/xiangqishan.com/]127.0.0.1:54
 [/xiangqiyouxi.com/]127.0.0.1:54
 [/xiangqu.com/]127.0.0.1:54
 [/xiangrikui.com/]127.0.0.1:54
@@ -77697,7 +77866,6 @@
 [/xiangruizulin.com/]127.0.0.1:54
 [/xiangshang360.com/]127.0.0.1:54
 [/xiangshangban.com/]127.0.0.1:54
-[/xiangshengbao.com/]127.0.0.1:54
 [/xiangshengnet.com/]127.0.0.1:54
 [/xiangshi.cc/]127.0.0.1:54
 [/xiangshi.video/]127.0.0.1:54
@@ -78160,6 +78328,7 @@
 [/xiaoyujia.com/]127.0.0.1:54
 [/xiaoyun.com/]127.0.0.1:54
 [/xiaoyusan.com/]127.0.0.1:54
+[/xiaoyuxitong.com/]127.0.0.1:54
 [/xiaoyuzhoufm.com/]127.0.0.1:54
 [/xiaozhao365.com/]127.0.0.1:54
 [/xiaozhenpaotui.com/]127.0.0.1:54
@@ -78194,6 +78363,7 @@
 [/xiawen.tv/]127.0.0.1:54
 [/xiawuyouke.com/]127.0.0.1:54
 [/xiayixing.com/]127.0.0.1:54
+[/xiayx.com/]127.0.0.1:54
 [/xiazai.live/]127.0.0.1:54
 [/xiazai126.com/]127.0.0.1:54
 [/xiazai163.com/]127.0.0.1:54
@@ -78630,6 +78800,7 @@
 [/xinluex.com/]127.0.0.1:54
 [/xinlvyy.com/]127.0.0.1:54
 [/xinmaizj.com/]127.0.0.1:54
+[/xinmanduo.com/]127.0.0.1:54
 [/xinmanhua.net/]127.0.0.1:54
 [/xinmaotao.net/]127.0.0.1:54
 [/xinmei365.com/]127.0.0.1:54
@@ -78751,6 +78922,7 @@
 [/xinyanggaopin.com/]127.0.0.1:54
 [/xinyao168.com/]127.0.0.1:54
 [/xinyaoapp.com/]127.0.0.1:54
+[/xinyaoshi.com/]127.0.0.1:54
 [/xinyapharm.com/]127.0.0.1:54
 [/xinyayk.com/]127.0.0.1:54
 [/xinyegang.com/]127.0.0.1:54
@@ -79060,6 +79232,7 @@
 [/xjzdjx.com/]127.0.0.1:54
 [/xjzhsh.com/]127.0.0.1:54
 [/xjzlyy.com/]127.0.0.1:54
+[/xk57.com/]127.0.0.1:54
 [/xkaxka.com/]127.0.0.1:54
 [/xkbbtang.com/]127.0.0.1:54
 [/xkcun.com/]127.0.0.1:54
@@ -79087,6 +79260,7 @@
 [/xl-ele.com/]127.0.0.1:54
 [/xl-soft.com/]127.0.0.1:54
 [/xl-vip.com/]127.0.0.1:54
+[/xl18z.com/]127.0.0.1:54
 [/xl5bb.com/]127.0.0.1:54
 [/xl5dd.com/]127.0.0.1:54
 [/xl5du.com/]127.0.0.1:54
@@ -79770,6 +79944,7 @@
 [/xugaoyang.com/]127.0.0.1:54
 [/xuguang.net/]127.0.0.1:54
 [/xuguangwangluo.com/]127.0.0.1:54
+[/xuhaijun.pw/]127.0.0.1:54
 [/xuhe56.com/]127.0.0.1:54
 [/xuheen.com/]127.0.0.1:54
 [/xuhongjx.com/]127.0.0.1:54
@@ -79782,6 +79957,7 @@
 [/xukou.net/]127.0.0.1:54
 [/xuld.net/]127.0.0.1:54
 [/xulizui6.com/]127.0.0.1:54
+[/xumengwang.com/]127.0.0.1:54
 [/xumingxiang.com/]127.0.0.1:54
 [/xumucloud.com/]127.0.0.1:54
 [/xumurc.com/]127.0.0.1:54
@@ -79987,6 +80163,7 @@
 [/xxsb.com/]127.0.0.1:54
 [/xxsfjx.com/]127.0.0.1:54
 [/xxshell.com/]127.0.0.1:54
+[/xxshu.com/]127.0.0.1:54
 [/xxsrmyy.com/]127.0.0.1:54
 [/xxsy.net/]127.0.0.1:54
 [/xxsypro.com/]127.0.0.1:54
@@ -80431,6 +80608,7 @@
 [/yangshijz.com/]127.0.0.1:54
 [/yangshuolvyou.com/]127.0.0.1:54
 [/yangsihan.com/]127.0.0.1:54
+[/yangtai.com/]127.0.0.1:54
 [/yangtaolujiu.com/]127.0.0.1:54
 [/yangtong.com/]127.0.0.1:54
 [/yangtse-automobile.com/]127.0.0.1:54
@@ -81129,6 +81307,7 @@
 [/yfmhgf.com/]127.0.0.1:54
 [/yfpayment.com/]127.0.0.1:54
 [/yfqh.tech/]127.0.0.1:54
+[/yfsafety.com/]127.0.0.1:54
 [/yfsail.net/]127.0.0.1:54
 [/yfservice.com/]127.0.0.1:54
 [/yfswjt.com/]127.0.0.1:54
@@ -81175,6 +81354,7 @@
 [/ygsdmedia.com/]127.0.0.1:54
 [/ygsf.com/]127.0.0.1:54
 [/ygsoft.com/]127.0.0.1:54
+[/ygtape.com/]127.0.0.1:54
 [/ygtcpa.com/]127.0.0.1:54
 [/ygtiyu.com/]127.0.0.1:54
 [/ygtl.com/]127.0.0.1:54
@@ -81926,6 +82106,7 @@
 [/yixiekeji.com/]127.0.0.1:54
 [/yixin.com/]127.0.0.1:54
 [/yixin.im/]127.0.0.1:54
+[/yixin5.com/]127.0.0.1:54
 [/yixincapital.com/]127.0.0.1:54
 [/yixinfinance.com/]127.0.0.1:54
 [/yixinfund.com/]127.0.0.1:54
@@ -82135,6 +82316,7 @@
 [/ylbycw.com/]127.0.0.1:54
 [/ylcapsule.com/]127.0.0.1:54
 [/ylcm.net/]127.0.0.1:54
+[/ylcncmy.com/]127.0.0.1:54
 [/ylcxsb.net/]127.0.0.1:54
 [/yldaye.com/]127.0.0.1:54
 [/yldigitallife.com/]127.0.0.1:54
@@ -82394,7 +82576,6 @@
 [/ynztrq.com/]127.0.0.1:54
 [/ynztzh.com/]127.0.0.1:54
 [/ynzy-tobacco.com/]127.0.0.1:54
-[/ynzzwl.com/]127.0.0.1:54
 [/yo4399.com/]127.0.0.1:54
 [/yoagoa.com/]127.0.0.1:54
 [/yobo.ink/]127.0.0.1:54
@@ -82604,6 +82785,7 @@
 [/youfabiao.com/]127.0.0.1:54
 [/youfan.pub/]127.0.0.1:54
 [/youfanerbuy.com/]127.0.0.1:54
+[/youfangou.com/]127.0.0.1:54
 [/youfangzx.com/]127.0.0.1:54
 [/youfengbio.com/]127.0.0.1:54
 [/youfubao.vip/]127.0.0.1:54
@@ -82724,6 +82906,7 @@
 [/youqiong.net/]127.0.0.1:54
 [/youqiwu.com/]127.0.0.1:54
 [/youqo.com/]127.0.0.1:54
+[/youqu.in/]127.0.0.1:54
 [/youquhui.com/]127.0.0.1:54
 [/your724sports.com/]127.0.0.1:54
 [/yourbin.com/]127.0.0.1:54
@@ -83103,6 +83286,7 @@
 [/ytdaily.com/]127.0.0.1:54
 [/ytdcloud.com/]127.0.0.1:54
 [/yte1.com/]127.0.0.1:54
+[/ytecn.com/]127.0.0.1:54
 [/ytedi.com/]127.0.0.1:54
 [/yteng.net/]127.0.0.1:54
 [/ytesting.com/]127.0.0.1:54
@@ -83289,6 +83473,7 @@
 [/yuchenw.com/]127.0.0.1:54
 [/yuchuan.org/]127.0.0.1:54
 [/yuchuantech.com/]127.0.0.1:54
+[/yuci998.com/]127.0.0.1:54
 [/yucoolgame.com/]127.0.0.1:54
 [/yucui.org/]127.0.0.1:54
 [/yucunkeji.com/]127.0.0.1:54
@@ -83341,6 +83526,7 @@
 [/yueleijia.xyz/]127.0.0.1:54
 [/yueliangshi.com/]127.0.0.1:54
 [/yuelongchina.com/]127.0.0.1:54
+[/yuelongyy.com/]127.0.0.1:54
 [/yueloo.com/]127.0.0.1:54
 [/yuelu.net/]127.0.0.1:54
 [/yuelun.com/]127.0.0.1:54
@@ -83447,6 +83633,7 @@
 [/yujiefs.com/]127.0.0.1:54
 [/yujingkj.com/]127.0.0.1:54
 [/yujiu.vip/]127.0.0.1:54
+[/yujpa.com/]127.0.0.1:54
 [/yukeinfo.com/]127.0.0.1:54
 [/yukeweb.com/]127.0.0.1:54
 [/yukework.com/]127.0.0.1:54
@@ -83910,6 +84097,7 @@
 [/yuyouyouxi.com/]127.0.0.1:54
 [/yuyue111.com/]127.0.0.1:54
 [/yuyue27.com/]127.0.0.1:54
+[/yuyuecoat.com/]127.0.0.1:54
 [/yuyuedushu.com/]127.0.0.1:54
 [/yuyueshop.com/]127.0.0.1:54
 [/yuyuetec.com/]127.0.0.1:54
@@ -84384,6 +84572,7 @@
 [/za-cosmetics.com/]127.0.0.1:54
 [/za-doctor.com/]127.0.0.1:54
 [/zabxib.com/]127.0.0.1:54
+[/zack.asia/]127.0.0.1:54
 [/zadervice.com/]127.0.0.1:54
 [/zaecu.com/]127.0.0.1:54
 [/zaeke.com/]127.0.0.1:54
@@ -84622,6 +84811,7 @@
 [/zcpm.net/]127.0.0.1:54
 [/zcpzj.com/]127.0.0.1:54
 [/zcqh.com/]127.0.0.1:54
+[/zcqss.com/]127.0.0.1:54
 [/zcqtz.com/]127.0.0.1:54
 [/zcrcw.com/]127.0.0.1:54
 [/zcrczp.com/]127.0.0.1:54
@@ -84837,6 +85027,7 @@
 [/zg-gaoling.com/]127.0.0.1:54
 [/zg-gyt.com/]127.0.0.1:54
 [/zg-import.com/]127.0.0.1:54
+[/zg-imsoft.com/]127.0.0.1:54
 [/zg-seastar.com/]127.0.0.1:54
 [/zg114jy.com/]127.0.0.1:54
 [/zg114w.com/]127.0.0.1:54
@@ -85146,6 +85337,7 @@
 [/zhangdu520.com/]127.0.0.1:54
 [/zhange8.com/]127.0.0.1:54
 [/zhangfeibiao.com/]127.0.0.1:54
+[/zhangferry.com/]127.0.0.1:54
 [/zhangfupeng.com/]127.0.0.1:54
 [/zhanggaoyuan.com/]127.0.0.1:54
 [/zhangge.net/]127.0.0.1:54
@@ -85187,6 +85379,7 @@
 [/zhangxinxu.com/]127.0.0.1:54
 [/zhangyi123.com/]127.0.0.1:54
 [/zhangyoushijie.com/]127.0.0.1:54
+[/zhangyu.com/]127.0.0.1:54
 [/zhangyu39.com/]127.0.0.1:54
 [/zhangyuanqiang.com/]127.0.0.1:54
 [/zhangyue.com/]127.0.0.1:54
@@ -86185,6 +86378,7 @@
 [/zhuji.com/]127.0.0.1:54
 [/zhuji.net/]127.0.0.1:54
 [/zhuji5.com/]127.0.0.1:54
+[/zhuji66.com/]127.0.0.1:54
 [/zhujia100.com/]127.0.0.1:54
 [/zhujia360.com/]127.0.0.1:54
 [/zhujiajiao.com/]127.0.0.1:54
@@ -86442,6 +86636,7 @@
 [/zilian5.com/]127.0.0.1:54
 [/ziliao8.cc/]127.0.0.1:54
 [/ziliao8.com/]127.0.0.1:54
+[/ziliref.com/]127.0.0.1:54
 [/zilongame.com/]127.0.0.1:54
 [/zilrms.com/]127.0.0.1:54
 [/ziluolanh.com/]127.0.0.1:54
@@ -87487,6 +87682,7 @@
 [/zpedu.com/]127.0.0.1:54
 [/zpedu.org/]127.0.0.1:54
 [/zpfdc.com/]127.0.0.1:54
+[/zphit.com/]127.0.0.1:54
 [/zphlkj.com/]127.0.0.1:54
 [/zphospital.com/]127.0.0.1:54
 [/zplay.com/]127.0.0.1:54

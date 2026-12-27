@@ -8374,6 +8374,7 @@
 [/applemei.com/]127.0.0.1:54
 [/applepopo.com/]127.0.0.1:54
 [/applezhang.com/]127.0.0.1:54
+[/applinzi.com/]127.0.0.1:54
 [/applogcdn.com/]127.0.0.1:54
 [/applon.net/]127.0.0.1:54
 [/applysquare.com/]127.0.0.1:54
@@ -8394,7 +8395,6 @@
 [/appshike.com/]127.0.0.1:54
 [/appshop.cc/]127.0.0.1:54
 [/appsimg.com/]127.0.0.1:54
-[/appsina.com/]127.0.0.1:54
 [/appstorehuan.com/]127.0.0.1:54
 [/apptaxi.net/]127.0.0.1:54
 [/appubang.com/]127.0.0.1:54
@@ -10426,6 +10426,7 @@
 [/bernouly.com/]127.0.0.1:54
 [/berrygenomics.com/]127.0.0.1:54
 [/bersilion.com/]127.0.0.1:54
+[/berui.com/]127.0.0.1:54
 [/bes.ren/]127.0.0.1:54
 [/besbranding.com/]127.0.0.1:54
 [/bescar.com/]127.0.0.1:54
@@ -13842,7 +13843,6 @@
 [/cdlbyl.com/]127.0.0.1:54
 [/cdlchd.com/]127.0.0.1:54
 [/cdlgp.com/]127.0.0.1:54
-[/cdliangwang.com/]127.0.0.1:54
 [/cdlingsou.com/]127.0.0.1:54
 [/cdlsym.com/]127.0.0.1:54
 [/cdlvbao.com/]127.0.0.1:54
@@ -17363,6 +17363,7 @@
 [/cnipr.com/]127.0.0.1:54
 [/cnirtrade.com/]127.0.0.1:54
 [/cnispgroup.com/]127.0.0.1:54
+[/cnitblog.com/]127.0.0.1:54
 [/cniteyes.com/]127.0.0.1:54
 [/cniti.com/]127.0.0.1:54
 [/cnitom.com/]127.0.0.1:54
@@ -17619,6 +17620,7 @@
 [/cnspeedtest.com/]127.0.0.1:54
 [/cnspeedtest.net/]127.0.0.1:54
 [/cnsphoto.com/]127.0.0.1:54
+[/cnsrack.com/]127.0.0.1:54
 [/cnssr.org/]127.0.0.1:54
 [/cnssssl.com/]127.0.0.1:54
 [/cnstock.com/]127.0.0.1:54
@@ -32835,6 +32837,7 @@
 [/hanlinedu.com/]127.0.0.1:54
 [/hanlinzhijia.com/]127.0.0.1:54
 [/hanlinzhijia.net/]127.0.0.1:54
+[/hanlka.com/]127.0.0.1:54
 [/hanlunjx.com/]127.0.0.1:54
 [/hanmaa.com/]127.0.0.1:54
 [/hanmads.com/]127.0.0.1:54
@@ -42158,6 +42161,7 @@
 [/jixie5188.com/]127.0.0.1:54
 [/jixiecun.com/]127.0.0.1:54
 [/jixiehonghong.com/]127.0.0.1:54
+[/jixiejiaoyu.com/]127.0.0.1:54
 [/jixiemuye.com/]127.0.0.1:54
 [/jixieshi.com/]127.0.0.1:54
 [/jixinbbd.com/]127.0.0.1:54
@@ -50342,7 +50346,6 @@
 [/medwant.com/]127.0.0.1:54
 [/meecec.com/]127.0.0.1:54
 [/meegobeta.com/]127.0.0.1:54
-[/meegoe.com/]127.0.0.1:54
 [/meeshow.com/]127.0.0.1:54
 [/meet-in-shanghai.net/]127.0.0.1:54
 [/meet99.com/]127.0.0.1:54
@@ -52498,6 +52501,7 @@
 [/myoldtime.com/]127.0.0.1:54
 [/myoppo.com/]127.0.0.1:54
 [/myorbita.net/]127.0.0.1:54
+[/myottad.com/]127.0.0.1:54
 [/myp17.com/]127.0.0.1:54
 [/mypaas.com/]127.0.0.1:54
 [/myparallelstory.com/]127.0.0.1:54
@@ -53088,6 +53092,7 @@
 [/ndkybio.com/]127.0.0.1:54
 [/ndmh.com/]127.0.0.1:54
 [/ndpharm.com/]127.0.0.1:54
+[/ndsad.com/]127.0.0.1:54
 [/ndscsoft.com/]127.0.0.1:54
 [/ndsyy.com/]127.0.0.1:54
 [/ndszgb.com/]127.0.0.1:54
@@ -58222,6 +58227,7 @@
 [/qiku.com/]127.0.0.1:54
 [/qikuaibao.com/]127.0.0.1:54
 [/qikucdn.com/]127.0.0.1:54
+[/qikula.com/]127.0.0.1:54
 [/qilaijian.com/]127.0.0.1:54
 [/qilang.net/]127.0.0.1:54
 [/qilanxiaozhu.co/]127.0.0.1:54
@@ -62228,6 +62234,7 @@
 [/sdxszhny.com/]127.0.0.1:54
 [/sdxszs.com/]127.0.0.1:54
 [/sdxtsz.com/]127.0.0.1:54
+[/sdxtxh.com/]127.0.0.1:54
 [/sdxvisa.com/]127.0.0.1:54
 [/sdxwyy.net/]127.0.0.1:54
 [/sdxzt.com/]127.0.0.1:54
@@ -64702,7 +64709,6 @@
 [/sinas3.com/]127.0.0.1:54
 [/sinashow.com/]127.0.0.1:54
 [/sinastorage.com/]127.0.0.1:54
-[/sinasws.com/]127.0.0.1:54
 [/sinauda.com/]127.0.0.1:54
 [/sinawap.com/]127.0.0.1:54
 [/sinawf.com/]127.0.0.1:54
@@ -75532,6 +75538,7 @@
 [/wingtecher.com/]127.0.0.1:54
 [/winheadhunter.com/]127.0.0.1:54
 [/winhealth.hk/]127.0.0.1:54
+[/winhlb.com/]127.0.0.1:54
 [/winhong.com/]127.0.0.1:54
 [/winicssec.com/]127.0.0.1:54
 [/winjoinit.com/]127.0.0.1:54
@@ -75575,6 +75582,7 @@
 [/wintimechina.com/]127.0.0.1:54
 [/winto100.com/]127.0.0.1:54
 [/wintodoor.com/]127.0.0.1:54
+[/wintom.net/]127.0.0.1:54
 [/wintopedu.com/]127.0.0.1:54
 [/wintrueholding.com/]127.0.0.1:54
 [/wintxt.com/]127.0.0.1:54
@@ -77252,7 +77260,6 @@
 [/xcgogo.site/]127.0.0.1:54
 [/xcgp.com/]127.0.0.1:54
 [/xcgwk.com/]127.0.0.1:54
-[/xcharger.net/]127.0.0.1:54
 [/xchjw.org/]127.0.0.1:54
 [/xchr-group.com/]127.0.0.1:54
 [/xchsgy.com/]127.0.0.1:54
@@ -78055,6 +78062,7 @@
 [/xiaoshituina.vip/]127.0.0.1:54
 [/xiaoshouhudong.com/]127.0.0.1:54
 [/xiaoshouyi.com/]127.0.0.1:54
+[/xiaoshuapp.com/]127.0.0.1:54
 [/xiaoshuiguo.com/]127.0.0.1:54
 [/xiaoshujiang.com/]127.0.0.1:54
 [/xiaoshuo1-sm.com/]127.0.0.1:54
@@ -78940,6 +78948,7 @@
 [/xiyouxi.com/]127.0.0.1:54
 [/xiyuanshuke.com/]127.0.0.1:54
 [/xiyuege.com/]127.0.0.1:54
+[/xiyuegr.com/]127.0.0.1:54
 [/xiyufine.com/]127.0.0.1:54
 [/xiyun.net/]127.0.0.1:54
 [/xizangqinglv.com/]127.0.0.1:54
@@ -79833,7 +79842,6 @@
 [/xunshou.com/]127.0.0.1:54
 [/xunsl.com/]127.0.0.1:54
 [/xunsn.com/]127.0.0.1:54
-[/xunsns.com/]127.0.0.1:54
 [/xuntongwuxian.com/]127.0.0.1:54
 [/xuntou.mobi/]127.0.0.1:54
 [/xuntuoguan.com/]127.0.0.1:54
@@ -81993,7 +82001,6 @@
 [/yizhiqingxie.com/]127.0.0.1:54
 [/yizhitou.com/]127.0.0.1:54
 [/yizhiwechat.com/]127.0.0.1:54
-[/yizhiweixin.com/]127.0.0.1:54
 [/yizhiws.com/]127.0.0.1:54
 [/yizhixiaogame.com/]127.0.0.1:54
 [/yizhiyc.com/]127.0.0.1:54
@@ -87021,7 +87028,6 @@
 [/zjwanma.com/]127.0.0.1:54
 [/zjwater.com/]127.0.0.1:54
 [/zjwater.org/]127.0.0.1:54
-[/zjwcjm.com/]127.0.0.1:54
 [/zjwebapp.com/]127.0.0.1:54
 [/zjwentou.com/]127.0.0.1:54
 [/zjwfgroup.com/]127.0.0.1:54
